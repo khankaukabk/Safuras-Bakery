@@ -1,0 +1,16 @@
+runConfig:
+  maxInstances: 2
+
+env:
+  - variable: NEXT_PUBLIC_ROOT_DOMAIN
+    value: "safuras.growsharecapital.org"
+  - variable: NEXT_PUBLIC_BASE_URL
+    value: "https://safuras.growsharecapital.org"
+  - variable: DATABASE_URL
+    secret: DATABASE_URL
+    availability:
+      - RUNTIME
+  - variable: RESEND_API_KEY
+    secret: RESEND_API_KEY
+    availability:
+      - RUNTIME
